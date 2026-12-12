@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Connect Privacy Policy</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="How Connect, the matrimony app, collects, uses, shares and deletes your personal information.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Noto+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Layout: brand band on top, then a sticky contents rail beside one readable column (stacks on phones). */
+:root {
+  --bg: #FCF9FA;
+  --surface: #F6EEF1;
+  --ink: #2B1A20;
+  --muted: #6A5860;
+  --rule: #E8DADF;
+  --berry: #76253C;
+  --berry-ink: #FFFFFF;
+  --gold: #9A6C14;
+  --link: #8A2C47;
+  --font-display: "Sora", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Noto Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17100F; --surface: #22171B; --ink: #F3EAED; --muted: #B9A7AE; --rule: #3A2930;
+    --berry: #5E1C2F; --berry-ink: #FFF5F7; --gold: #E2B868; --link: #F0A3B8;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #17100F; --surface: #22171B; --ink: #F3EAED; --muted: #B9A7AE; --rule: #3A2930;
+  --berry: #5E1C2F; --berry-ink: #FFF5F7; --gold: #E2B868; --link: #F0A3B8;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 1rem/1.7 var(--font-body);
+  -webkit-text-size-adjust: 100%;
+}
+a { color: var(--link); text-underline-offset: 2px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 3px; }
+
+.band {
+  background: var(--berry);
+  color: var(--berry-ink);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.band-inner, .wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.band-inner { padding-block: 2.25rem 2.5rem; display: grid; gap: 1.25rem; }
+.brand { display: flex; align-items: center; gap: .75rem; font: 600 1.05rem/1 var(--font-display); letter-spacing: .01em; }
+.brand img { width: 40px; height: 40px; border-radius: 10px; display: block; }
+.band h1 {
+  margin: 0;
+  font: 700 clamp(1.9rem, 5vw, 2.8rem)/1.1 var(--font-display);
+  letter-spacing: -.01em;
+  text-wrap: balance;
+}
+.meta { margin: 0; font-size: .9rem; opacity: .85; }
+
+.wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 3rem; padding-block: 2.5rem 4rem; }
+@media (max-width: 820px) { .wrap { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding-block: 1.5rem 3rem; } }
+
+nav.toc { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 1.5rem); align-self: start; font-size: .875rem; }
+nav.toc .label, .eyebrow {
+  font: 600 .72rem/1 var(--font-display);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+nav.toc ol { list-style: none; margin: .9rem 0 0; padding: 0; display: grid; gap: .1rem; }
+nav.toc a { display: block; padding: .3rem 0 .3rem .75rem; border-left: 2px solid var(--rule); color: var(--muted); text-decoration: none; line-height: 1.35; }
+nav.toc a:hover { color: var(--ink); border-left-color: var(--berry); }
+details.toc-mobile { display: none; }
+@media (max-width: 820px) {
+  nav.toc { display: none; }
+  details.toc-mobile { display: block; border: 1px solid var(--rule); border-radius: 10px; padding: .75rem 1rem; background: var(--surface); }
+  details.toc-mobile summary { cursor: pointer; font: 600 .9rem/1.4 var(--font-display); }
+  details.toc-mobile ol { margin: .75rem 0 .25rem; padding-left: 1.25rem; font-size: .9rem; display: grid; gap: .35rem; }
+}
+
+main { min-width: 0; max-width: 68ch; }
+.glance { background: var(--surface); border-radius: 12px; padding: 1.25rem 1.5rem; display: grid; gap: .6rem; }
+.glance ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .45rem; }
+section { padding-top: 2.25rem; scroll-margin-top: 1rem; }
+section + section { border-top: 1px solid var(--rule); margin-top: 2.25rem; }
+h2 { margin: 0 0 .75rem; font: 600 1.3rem/1.3 var(--font-display); text-wrap: balance; }
+h3 { margin: 1.5rem 0 .4rem; font: 600 1rem/1.4 var(--font-display); }
+p { margin: 0 0 .9rem; }
+ul.list { margin: 0 0 .9rem; padding-left: 1.2rem; display: grid; gap: .4rem; }
+strong { font-weight: 600; }
+.table-scroll { overflow-x: auto; margin: .5rem 0 1rem; border: 1px solid var(--rule); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; min-width: 520px; }
+th, td { text-align: left; vertical-align: top; padding: .65rem .85rem; border-bottom: 1px solid var(--rule); }
+th { font: 600 .78rem/1.3 var(--font-display); letter-spacing: .04em; color: var(--muted); background: var(--surface); }
+tr:last-child td { border-bottom: 0; }
+.callout { border: 1px solid var(--berry); border-radius: 12px; padding: 1.1rem 1.3rem; margin: 1rem 0; }
+.callout p:last-child { margin-bottom: 0; }
+.addr { font-family: var(--font-display); font-weight: 600; word-break: break-all; }
+footer { color: var(--muted); font-size: .85rem; padding-top: 2.5rem; }
+</style>
+</head>
+<body>
+
+<header class="band">
+  <div class="band-inner">
+    <div class="brand"><img src="data:image/png;base64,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" alt="" width="40" height="40">Connect</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective 13 December 2026 · Applies to the Connect app on Android and iPhone</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Contents">
+    <div class="label">Contents</div>
+    <ol>
+      <li><a href="#who-we-are">Who we are</a></li>
+      <li><a href="#what-we-collect">What we collect</a></li>
+      <li><a href="#permissions">Phone permissions</a></li>
+      <li><a href="#how-we-use">How we use it</a></li>
+      <li><a href="#what-members-see">What other members see</a></li>
+      <li><a href="#sharing">Who we share it with</a></li>
+      <li><a href="#storage">Where it is stored</a></li>
+      <li><a href="#retention">How long we keep it</a></li>
+      <li><a href="#delete-account">Delete your account</a></li>
+      <li><a href="#your-rights">Your rights</a></li>
+      <li><a href="#age">Age limit</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#grievance">Grievance Officer</a></li>
+      <li><a href="#changes">Changes</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <details class="toc-mobile">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#who-we-are">Who we are</a></li>
+        <li><a href="#what-we-collect">What we collect</a></li>
+        <li><a href="#permissions">Phone permissions</a></li>
+        <li><a href="#how-we-use">How we use it</a></li>
+        <li><a href="#what-members-see">What other members see</a></li>
+        <li><a href="#sharing">Who we share it with</a></li>
+        <li><a href="#storage">Where it is stored</a></li>
+        <li><a href="#retention">How long we keep it</a></li>
+        <li><a href="#delete-account">Delete your account</a></li>
+        <li><a href="#your-rights">Your rights</a></li>
+        <li><a href="#age">Age limit</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#grievance">Grievance Officer</a></li>
+        <li><a href="#changes">Changes</a></li>
+      </ol>
+    </details>
+
+    <div class="glance" style="margin-top:1.5rem">
+      <div class="eyebrow">In short</div>
+      <ul>
+        <li>Your phone number is used only to log you in. Other members never see it.</li>
+        <li>Other members see the profile you fill in, and how far away you are in kilometres, never your exact location.</li>
+        <li>We do not sell your data and there are no ads in Connect.</li>
+        <li>Payments go through Google Play or the App Store. We never see your card, UPI or bank details.</li>
+        <li>You can delete your account at any time, and your profile, photos, matches and messages are deleted with it.</li>
+      </ul>
+    </div>
+
+    <section id="who-we-are">
+      <h2>Who we are</h2>
+      <p>Connect is a matrimony app that helps people find a life partner. It is run by Puneeth KJ, an individual based in Hassan, Karnataka, India ("we", "us"). We decide how your personal data is used, which makes us the Data Fiduciary under India's Digital Personal Data Protection Act, 2023.</p>
+      <p>This policy explains what we collect, why, who we share it with, and the choices you have. It sits alongside the Terms and Conditions in the app, under Profile → Settings → Terms &amp; privacy policy.</p>
+    </section>
+
+    <section id="what-we-collect">
+      <h2>What we collect</h2>
+      <h3>When you sign up</h3>
+      <ul class="list">
+        <li><strong>Phone number</strong>, to send you a one-time password (OTP) and log you in.</li>
+      </ul>
+      <h3>Your profile</h3>
+      <ul class="list">
+        <li>Name, date of birth, gender and height.</li>
+        <li>Photos you upload, and a live selfie taken in the app to verify that your photos are really you.</li>
+        <li>City, and your location if you allow it (see <a href="#permissions">Phone permissions</a>).</li>
+        <li>Religion, community or caste, sub-caste and mother tongue.</li>
+        <li>Education, profession and income range.</li>
+        <li>Marital status, diet, smoking and drinking habits, family details and anything you write in your profile answers.</li>
+        <li>The partner preferences you set.</li>
+      </ul>
+      <p>Some of these, such as religion and caste, are personal and sensitive. You provide them so that you can be matched within the communities you choose, and they appear on your profile for other members to see.</p>
+      <h3>When you use the app</h3>
+      <ul class="list">
+        <li>Likes, notes, proposals, shortlists, matches, blocks and reports.</li>
+        <li>Chat messages and voice notes you send to your matches, and milestones you mark together.</li>
+        <li>Messages you send to our support team, and feedback you give when deleting your account.</li>
+        <li>Your Premium status and purchase confirmations from Google Play or the App Store.</li>
+      </ul>
+      <h3>From your device</h3>
+      <ul class="list">
+        <li>A notification token, so we can send you push notifications.</li>
+        <li>Device model, operating system and app version, to keep your account secure, enforce bans and fix problems.</li>
+      </ul>
+      <p>We do not use advertising IDs, we do not track you across other apps or websites, and there are no third-party analytics or advertising tools in Connect.</p>
+    </section>
+
+    <section id="permissions">
+      <h2>Phone permissions</h2>
+      <p>Connect asks for each permission only when you use the feature that needs it. You can turn any of them off in your phone's settings, and the rest of the app keeps working.</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">Permission</th><th scope="col">Why Connect asks</th></tr></thead>
+          <tbody>
+            <tr><td>Camera</td><td>To take profile photos and the live selfie that verifies your profile.</td></tr>
+            <tr><td>Photos</td><td>To choose profile photos from your gallery.</td></tr>
+            <tr><td>Microphone</td><td>To record voice notes in chat. Only when you hold the record button.</td></tr>
+            <tr><td>Location (while using the app)</td><td>To show you people nearby and how far away they are. Never collected in the background.</td></tr>
+            <tr><td>Notifications</td><td>To tell you about new matches, messages and interest in your profile.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="how-we-use">
+      <h2>How we use it</h2>
+      <ul class="list">
+        <li>To create your account, log you in and keep it secure.</li>
+        <li>To show your profile to compatible members and show you profiles that match your preferences.</li>
+        <li>To verify photos and check that profiles are genuine.</li>
+        <li>To deliver your messages and voice notes, and notify you about activity on your account.</li>
+        <li>To give you the Premium features you paid for.</li>
+        <li>To review reports and blocks, remove fake or abusive profiles, and stop banned people from signing up again.</li>
+        <li>To answer your support requests and improve the app.</li>
+        <li>To meet our legal obligations, for example when a court or government authority lawfully asks for information.</li>
+      </ul>
+      <p>We process your data on the basis of the consent you give when you create your account and agree to this policy. You can withdraw that consent at any time by deleting your account.</p>
+    </section>
+
+    <section id="what-members-see">
+      <h2>What other members see</h2>
+      <p>Other members can see the profile you fill in: your photos, profile answers and details such as age, city, religion, community, education and profession. They also see roughly how far away you are, in kilometres.</p>
+      <p>They never see your phone number or your exact location. Only you and your match can read your chat messages and voice notes.</p>
+      <p>You can hide your profile at any time with Hold profile or Pause discovery in Settings, and you can block anyone so they no longer see you.</p>
+    </section>
+
+    <section id="sharing">
+      <h2>Who we share it with</h2>
+      <p>We do not sell or rent your personal data, and we do not share it with advertisers or data brokers. We share only what each of these service providers needs to run Connect for us:</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">Provider</th><th scope="col">What it does</th><th scope="col">What it receives</th></tr></thead>
+          <tbody>
+            <tr><td>Supabase</td><td>Hosts our database, logins and photo storage</td><td>All the account and profile data described above</td></tr>
+            <tr><td>Fast2SMS</td><td>Sends your login OTP by SMS</td><td>Your phone number and the OTP</td></tr>
+            <tr><td>Expo and Google Firebase Cloud Messaging</td><td>Deliver push notifications to your phone</td><td>Your notification token and the notification text</td></tr>
+            <tr><td>Google Play and Apple App Store</td><td>Process Premium payments</td><td>Your purchase, under your Google or Apple account</td></tr>
+            <tr><td>RevenueCat</td><td>Confirms purchases and tracks your Premium status</td><td>An account ID that does not contain your name or phone number, and your purchase records</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>We may also disclose information if Indian law requires it, to protect a member's safety, or to investigate fraud or a breach of our Terms.</p>
+    </section>
+
+    <section id="storage">
+      <h2>Where it is stored</h2>
+      <p>Your data is stored on Supabase servers in Singapore. Some of the providers above may process data in other countries, including the United States. We use providers that protect data to recognised industry standards, and transfers follow Indian law, including any restrictions the Government of India places on transfers to particular countries.</p>
+    </section>
+
+    <section id="retention">
+      <h2>How long we keep it</h2>
+      <p>We keep your data while your account exists. When you delete your account, your profile, photos, verification selfie, profile answers, preferences, likes, matches, messages and voice notes are permanently deleted straight away.</p>
+      <p>A few records are kept after deletion:</p>
+      <ul class="list">
+        <li><strong>Banned accounts:</strong> if your account was banned for breaking our Terms, we keep your phone number on a blocked list so the account cannot be recreated.</li>
+        <li><strong>Deletion feedback:</strong> if you tell us why you are leaving, we keep that feedback with your phone number in an admin-only record.</li>
+        <li><strong>Purchase records:</strong> Google, Apple and RevenueCat keep their own payment records under their own policies and legal obligations.</li>
+        <li><strong>Backups:</strong> deleted data can stay in our hosting provider's routine backups for a short time until those backups are replaced.</li>
+      </ul>
+    </section>
+
+    <section id="delete-account">
+      <h2>Delete your account</h2>
+      <div class="callout">
+        <p><strong>In the app:</strong> open Connect, go to Profile → Settings → Delete account, and confirm. Your account and data are deleted immediately and cannot be recovered.</p>
+        <p><strong>Without the app:</strong> email <span class="addr">support@connectmodernmatrimony.online</span> with the subject "Delete my account" and the phone number you signed up with. We will confirm the request is yours and delete the account within 7 days.</p>
+      </div>
+      <p>Deleting the app from your phone does not delete your account. If you have a Premium subscription, cancel it in Google Play or the App Store as well, because deleting your account does not stop the store from renewing it.</p>
+    </section>
+
+    <section id="your-rights">
+      <h2>Your rights</h2>
+      <p>Under the Digital Personal Data Protection Act, 2023 you can:</p>
+      <ul class="list">
+        <li><strong>Access</strong> a summary of the personal data we hold about you and who we have shared it with.</li>
+        <li><strong>Correct or update</strong> your data. You can edit most of your profile yourself in the app.</li>
+        <li><strong>Erase</strong> your data by deleting your account.</li>
+        <li><strong>Withdraw consent</strong> at any time, which means deleting your account.</li>
+        <li><strong>Nominate</strong> someone to exercise these rights for you if you die or can no longer do so yourself.</li>
+        <li><strong>Raise a grievance</strong> with our Grievance Officer, and then with the Data Protection Board of India if you are not satisfied.</li>
+      </ul>
+      <p>To use any of these rights, email <span class="addr">support@connectmodernmatrimony.online</span> from any address and include the phone number on your account.</p>
+    </section>
+
+    <section id="age">
+      <h2>Age limit</h2>
+      <p>Connect is only for people who are at least 21 years old and legally able to marry under Indian law. We do not knowingly collect data from anyone younger. If we learn that a member is under 21, we delete the account.</p>
+    </section>
+
+    <section id="security">
+      <h2>Security</h2>
+      <p>All data travels between the app and our servers over encrypted connections. Access rules in our database mean a member can only read or change their own data, plus the data of people they have matched with where the app allows it. Only authorised admins can see account details, and only to handle reports, moderation and support.</p>
+      <p>No system is perfectly secure. If a breach affects your personal data, we will tell you and the Data Protection Board of India as the law requires.</p>
+    </section>
+
+    <section id="grievance">
+      <h2>Grievance Officer</h2>
+      <p>For any complaint about how your data is handled or about content on Connect, contact our Grievance Officer. This role is required by the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 and the Digital Personal Data Protection Act, 2023.</p>
+      <div class="callout">
+        <p><strong>Puneeth KJ</strong>, Grievance Officer<br>Connect, Hassan, Karnataka, India<br>Email: <span class="addr">support@connectmodernmatrimony.online</span></p>
+      </div>
+      <p>We acknowledge complaints within 24 hours and resolve them within 15 days.</p>
+    </section>
+
+    <section id="changes">
+      <h2>Changes to this policy</h2>
+      <p>If we make an important change to this policy, we will tell you in the app before it takes effect and update the date at the top of this page.</p>
+    </section>
+
+    <footer>
+      <p>Questions about this policy? Write to <span class="addr">support@connectmodernmatrimony.online</span>.</p>
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>
