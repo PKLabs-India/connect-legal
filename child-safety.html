@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Connect Child Safety Standards</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="How Connect, the matrimony app, collects, uses, shares and deletes your personal information.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Noto+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Layout: brand band on top, then a sticky contents rail beside one readable column (stacks on phones). */
+:root {
+  --bg: #FCF9FA;
+  --surface: #F6EEF1;
+  --ink: #2B1A20;
+  --muted: #6A5860;
+  --rule: #E8DADF;
+  --berry: #76253C;
+  --berry-ink: #FFFFFF;
+  --gold: #9A6C14;
+  --link: #8A2C47;
+  --font-display: "Sora", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Noto Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17100F; --surface: #22171B; --ink: #F3EAED; --muted: #B9A7AE; --rule: #3A2930;
+    --berry: #5E1C2F; --berry-ink: #FFF5F7; --gold: #E2B868; --link: #F0A3B8;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #17100F; --surface: #22171B; --ink: #F3EAED; --muted: #B9A7AE; --rule: #3A2930;
+  --berry: #5E1C2F; --berry-ink: #FFF5F7; --gold: #E2B868; --link: #F0A3B8;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 1rem/1.7 var(--font-body);
+  -webkit-text-size-adjust: 100%;
+}
+a { color: var(--link); text-underline-offset: 2px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 3px; }
+
+.band {
+  background: var(--berry);
+  color: var(--berry-ink);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.band-inner, .wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.band-inner { padding-block: 2.25rem 2.5rem; display: grid; gap: 1.25rem; }
+.brand { display: flex; align-items: center; gap: .75rem; font: 600 1.05rem/1 var(--font-display); letter-spacing: .01em; }
+.brand img { width: 40px; height: 40px; border-radius: 10px; display: block; }
+.band h1 {
+  margin: 0;
+  font: 700 clamp(1.9rem, 5vw, 2.8rem)/1.1 var(--font-display);
+  letter-spacing: -.01em;
+  text-wrap: balance;
+}
+.meta { margin: 0; font-size: .9rem; opacity: .85; }
+
+.wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 3rem; padding-block: 2.5rem 4rem; }
+@media (max-width: 820px) { .wrap { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding-block: 1.5rem 3rem; } }
+
+nav.toc { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 1.5rem); align-self: start; font-size: .875rem; }
+nav.toc .label, .eyebrow {
+  font: 600 .72rem/1 var(--font-display);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+nav.toc ol { list-style: none; margin: .9rem 0 0; padding: 0; display: grid; gap: .1rem; }
+nav.toc a { display: block; padding: .3rem 0 .3rem .75rem; border-left: 2px solid var(--rule); color: var(--muted); text-decoration: none; line-height: 1.35; }
+nav.toc a:hover { color: var(--ink); border-left-color: var(--berry); }
+details.toc-mobile { display: none; }
+@media (max-width: 820px) {
+  nav.toc { display: none; }
+  details.toc-mobile { display: block; border: 1px solid var(--rule); border-radius: 10px; padding: .75rem 1rem; background: var(--surface); }
+  details.toc-mobile summary { cursor: pointer; font: 600 .9rem/1.4 var(--font-display); }
+  details.toc-mobile ol { margin: .75rem 0 .25rem; padding-left: 1.25rem; font-size: .9rem; display: grid; gap: .35rem; }
+}
+
+main { min-width: 0; max-width: 68ch; }
+.glance { background: var(--surface); border-radius: 12px; padding: 1.25rem 1.5rem; display: grid; gap: .6rem; }
+.glance ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .45rem; }
+section { padding-top: 2.25rem; scroll-margin-top: 1rem; }
+section + section { border-top: 1px solid var(--rule); margin-top: 2.25rem; }
+h2 { margin: 0 0 .75rem; font: 600 1.3rem/1.3 var(--font-display); text-wrap: balance; }
+h3 { margin: 1.5rem 0 .4rem; font: 600 1rem/1.4 var(--font-display); }
+p { margin: 0 0 .9rem; }
+ul.list { margin: 0 0 .9rem; padding-left: 1.2rem; display: grid; gap: .4rem; }
+strong { font-weight: 600; }
+.table-scroll { overflow-x: auto; margin: .5rem 0 1rem; border: 1px solid var(--rule); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; min-width: 520px; }
+th, td { text-align: left; vertical-align: top; padding: .65rem .85rem; border-bottom: 1px solid var(--rule); }
+th { font: 600 .78rem/1.3 var(--font-display); letter-spacing: .04em; color: var(--muted); background: var(--surface); }
+tr:last-child td { border-bottom: 0; }
+.callout { border: 1px solid var(--berry); border-radius: 12px; padding: 1.1rem 1.3rem; margin: 1rem 0; }
+.callout p:last-child { margin-bottom: 0; }
+.addr { font-family: var(--font-display); font-weight: 600; word-break: break-all; }
+footer { color: var(--muted); font-size: .85rem; padding-top: 2.5rem; }
+</style>
+</head>
+<body>
+
+<header class="band">
+  <div class="band-inner">
+    <h1>Child Safety Standards</h1>
+    <p class="meta">Effective 15 December 2026 · Applies to the Connect app on Android and iPhone</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Contents">
+    <div class="label">Contents</div>
+    <ol>
+      <li><a href="#our-standard">Our standard</a></li>
+      <li><a href="#adults-only">Adults only</a></li>
+      <li><a href="#prevention">How we prevent abuse</a></li>
+      <li><a href="#report">How to report</a></li>
+      <li><a href="#response">What we do with a report</a></li>
+      <li><a href="#authorities">Working with authorities</a></li>
+      <li><a href="#contact">Child safety contact</a></li>
+      <li><a href="#changes">Changes</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <details class="toc-mobile">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#our-standard">Our standard</a></li>
+        <li><a href="#adults-only">Adults only</a></li>
+        <li><a href="#prevention">How we prevent abuse</a></li>
+        <li><a href="#report">How to report</a></li>
+        <li><a href="#response">What we do with a report</a></li>
+        <li><a href="#authorities">Working with authorities</a></li>
+        <li><a href="#contact">Child safety contact</a></li>
+        <li><a href="#changes">Changes</a></li>
+      </ol>
+    </details>
+
+    <div class="glance" style="margin-top:1.5rem">
+      <div class="eyebrow">In short</div>
+      <ul class="list">
+        <li>Connect is only for adults aged 21 and over. Children are not allowed to use it.</li>
+        <li>We have zero tolerance for child sexual abuse and exploitation (CSAE) and child sexual abuse material (CSAM).</li>
+        <li>Anyone can report a profile or chat in the app, including as an "Underage user".</li>
+        <li>We remove violating content, permanently ban the account and its phone number, and report to the authorities.</li>
+      </ul>
+    </div>
+
+    <section id="our-standard">
+      <h2>Our standard</h2>
+      <p>Connect is a matrimony app run by Puneeth KJ, Hassan, Karnataka, India. It helps adults find a life partner.</p>
+      <p>We prohibit any content or behaviour that sexually exploits, abuses or endangers children. This includes:</p>
+      <ul class="list">
+        <li>sharing, requesting or linking to child sexual abuse material in any form, including drawn, edited or AI-generated images</li>
+        <li>grooming, meaning contact with a child aimed at sexual abuse or exploitation</li>
+        <li>sexualising minors in photos, profiles, notes or messages</li>
+        <li>trafficking, or offering or seeking a child for marriage or sexual purposes</li>
+        <li>sextortion, meaning threats to share intimate images of a minor</li>
+      </ul>
+      <p>These rules apply to profiles, photos, highlights, notes, proposals and chat messages. Breaking them leads to a permanent ban and a report to the authorities.</p>
+    </section>
+
+    <section id="adults-only">
+      <h2>Adults only</h2>
+      <p>You must be at least 21 years old to use Connect. Everyone enters their date of birth when they sign up, and the app does not let anyone under 21 create a profile.</p>
+      <p>If we learn that a member is under 21, we remove their account straight away.</p>
+    </section>
+
+    <section id="prevention">
+      <h2>How we prevent abuse</h2>
+      <ul class="list">
+        <li><strong>Verified phone numbers.</strong> Every account is tied to an Indian mobile number confirmed by a one-time code.</li>
+        <li><strong>Photo review.</strong> Our team reviews profile photos, and a photo that breaks our rules is removed.</li>
+        <li><strong>Live selfie verification.</strong> Members can take a live selfie to confirm their photos are really them, and the verified badge is shown on their profile.</li>
+        <li><strong>Chat only after a mutual match.</strong> Nobody can message a member unless both people have liked each other.</li>
+        <li><strong>No contact details before a match.</strong> Phone numbers and social media handles are blocked in notes and proposals sent before a match, so contact can't move off the app unchecked.</li>
+        <li><strong>Banned numbers stay banned.</strong> When an account is banned, its phone number cannot be used to sign up again.</li>
+      </ul>
+    </section>
+
+    <section id="report">
+      <h2>How to report</h2>
+      <h3>In the app</h3>
+      <p>Tap <strong>Report</strong> on any profile, in Discover or in a chat. Choose a reason such as <strong>Underage user</strong>, <strong>Inappropriate photos</strong> or <strong>Harassment or abuse</strong>. You can add details and a screenshot. The person is blocked for you straight away.</p>
+      <h3>By email</h3>
+      <p>Write to <span class="addr">support@connectmodernmatrimony.online</span>. Include the person's name as it appears on Connect and what you saw. You don't need a Connect account to report.</p>
+      <h3>Outside the app</h3>
+      <p>If a child is in immediate danger, call <strong>112</strong>. You can also report to:</p>
+      <ul class="list">
+        <li>the National Cyber Crime Reporting Portal at <span class="addr">cybercrime.gov.in</span>, or the cyber crime helpline <strong>1930</strong></li>
+        <li>Childline India on <strong>1098</strong></li>
+      </ul>
+    </section>
+
+    <section id="response">
+      <h2>What we do with a report</h2>
+      <p>We treat child safety reports as our highest priority and review them within 24 hours. When a report is confirmed, we:</p>
+      <ul class="list">
+        <li>remove the content and permanently ban the account and its phone number</li>
+        <li>keep the evidence securely, as the law requires, so it can be given to the police</li>
+        <li>report the matter to the authorities, as described below</li>
+      </ul>
+      <p>We never share the reporter's identity with the person reported.</p>
+    </section>
+
+    <section id="authorities">
+      <h2>Working with authorities</h2>
+      <p>We comply with Indian child protection laws, including the Protection of Children from Sexual Offences (POCSO) Act, 2012, the Information Technology Act, 2000 and the IT Rules, 2021.</p>
+      <p>When we become aware of child sexual abuse material or of a child at risk, we report it to the police or the Special Juvenile Police Unit, and through the National Cyber Crime Reporting Portal. Where appropriate, we also report to the National Center for Missing &amp; Exploited Children (NCMEC). We cooperate fully with lawful requests from law enforcement.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Child safety contact</h2>
+      <p>Our designated contact for child safety and CSAM prevention can speak about these practices and our compliance:</p>
+      <div class="callout">
+        <p><strong>Puneeth KJ</strong>, Child Safety Contact<br>Connect, Hassan, Karnataka, India<br>Email: <span class="addr">support@connectmodernmatrimony.online</span></p>
+      </div>
+    </section>
+
+    <section id="changes">
+      <h2>Changes to these standards</h2>
+      <p>We review these standards regularly and update the date at the top of this page when they change. Our full privacy policy is at <a href="./">pklabs-india.github.io/connect-legal</a>.</p>
+    </section>
+
+    <footer>
+      <p>To report a child safety concern, write to <span class="addr">support@connectmodernmatrimony.online</span>.</p>
+    </footer>
+  </main>
+</div>
+
+</body>
+</html>
